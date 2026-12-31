@@ -1,45 +1,45 @@
 {
-  "atualizado_em": "2026-12-30 20:49:42 -0300",
+  "atualizado_em": "2026-12-31 17:07:11 -0300",
   "fundos": {
     "53497497000161": {
       "nome": "Artesanal Multimercado Prev FIM RL",
-      "cota": 1.4244549,
-      "data": "2026-12-28"
+      "cota": 1.425335,
+      "data": "2026-12-29"
     },
     "33146130000196": {
       "nome": "Trigono 70 Prev FICFIM",
-      "cota": 1.8383647,
-      "data": "2026-12-28"
+      "cota": 1.8595696,
+      "data": "2026-12-29"
     },
     "41498482000139": {
       "nome": "Kapitalo K10 Global BTG Prev FICFIM",
-      "cota": 1.96178732,
-      "data": "2026-12-28"
+      "cota": 1.96783675,
+      "data": "2026-12-29"
     },
     "33701820000160": {
       "nome": "SulAmerica Prev FICFIRF CrPr",
-      "cota": 19.24279823,
-      "data": "2026-12-28"
+      "cota": 19.25379491,
+      "data": "2026-12-29"
     },
     "52856535000162": {
       "nome": "Kinea Dakar BTG Prev FICFIRF LP RL",
-      "cota": 1.378236635177,
-      "data": "2026-12-28"
+      "cota": 1.378440770279,
+      "data": "2026-12-29"
     },
     "51867306000180": {
       "nome": "MAG PREV CASH FICFIRF ACESS",
-      "cota": 1.51326758,
-      "data": "2026-12-28"
+      "cota": 1.51400999,
+      "data": "2026-12-29"
     },
     "44803273000140": {
       "nome": "Verde Prev FIE FIM Access",
-      "cota": 1.419631,
-      "data": "2026-12-28"
+      "cota": 1.4173297,
+      "data": "2026-12-29"
     },
     "57166392000180": {
       "nome": "HASHDEX HIGH SHARPE LONG-BIASED",
-      "cota": 1.00094437,
-      "data": "2026-12-28"
+      "cota": 0.99745646,
+      "data": "2026-12-29"
     }
   }
 }
